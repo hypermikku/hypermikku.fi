@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hi, I'm Mikku</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A6%84%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Mikku: the new, shinier, more-myself me. Based in Tampere, between chapters and open to what's next.">
+<meta property="og:title" content="Hi, I'm Mikku">
+<meta property="og:description" content="The new, shinier, more-myself me. Tampere, Finland. Talks straight, finds the edge cases, brings the joy.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://hypermikku.fi/hero.jpg">
+<meta property="og:url" content="https://hypermikku.fi/">
+<meta name="theme-color" content="#150a26">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Rubik:wght@400;500;800;900&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#150a26;--ink:#fbeefe;--red:#ff4f8b;--card:#24123d;--sky:#b99cff;--deep:#0c0618}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:radial-gradient(1.5px 1.5px at 12% 18%,#fff9 50%,#0000),radial-gradient(1px 1px at 70% 8%,#fffa 50%,#0000),radial-gradient(1.5px 1.5px at 85% 40%,#ffd6f099 50%,#0000),radial-gradient(1px 1px at 33% 60%,#fff8 50%,#0000),radial-gradient(1.5px 1.5px at 55% 85%,#d9c8ff99 50%,#0000),radial-gradient(900px 600px at 80% 0%,#3a1660,#0000),var(--bg);background-size:420px 420px,380px 380px,460px 460px,350px 350px,400px 400px,100% 100%,auto;color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:18px 0;flex-wrap:nowrap}
+nav b{font-weight:900;font-size:20px}
+nav .links{display:flex;gap:2px;flex-wrap:nowrap}
+nav .links a{text-decoration:none;padding:10px 14px;border-radius:99px;font-weight:500;min-height:44px;display:inline-flex;align-items:center}
+nav .links a:hover,nav .links a:focus-visible{background:var(--red);color:#fff;outline:none}
+.hand{font-family:Caveat,cursive;font-weight:700}
+header{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:center;padding:20px 0 50px}
+h1{font-family:Fredoka,Rubik,sans-serif;font-weight:700;font-size:clamp(48px,8vw,96px);line-height:.95;margin:0 0 18px;letter-spacing:-.02em}
+h2{font-family:Fredoka,Rubik,sans-serif;font-weight:700;font-size:clamp(32px,4.4vw,52px);line-height:1.05;margin:0 0 22px}
+.lede{font-size:clamp(18px,2vw,22px);max-width:34ch;margin:0 0 22px}
+.tag{font-size:30px;color:var(--red);transform:rotate(-3deg);display:inline-block;margin-bottom:6px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{font:600 17px Rubik,sans-serif;border:3px solid var(--red);background:var(--red);color:#fff;padding:12px 22px;border-radius:99px;text-decoration:none;min-height:48px;display:inline-flex;align-items:center;cursor:pointer}
+.btn.o{background:transparent;color:var(--ink);border-color:var(--sky)}
+.btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+svg.hero{width:100%;height:auto;display:block}
+.blank{border-bottom:3px dashed var(--red);padding:0 4px;color:#ff8fb8;font-weight:600;outline:none;cursor:text}
+.blank.filled{color:inherit;border-bottom-color:transparent}
+.blank:focus{background:#fff1;border-bottom-style:solid}
+.note{font-size:14px;opacity:.8;margin-top:14px}
+section{padding:70px 0}
+.band{background:var(--deep);color:var(--ink)}
+.band .blank{color:#ff8fb8;border-color:#ff8fb8}
+.band .blank.filled{color:inherit}
+.red{background:linear-gradient(135deg,#5b1a7a,#a0236b);color:#fff}
+.red .blank{color:#fff;border-color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.card{background:var(--card);color:var(--ink);border:2px solid #b99cff66;border-radius:24px;padding:22px;box-shadow:0 0 0 1px #0000,0 10px 30px #ff4f8b22}
+.card:nth-child(2n){transform:rotate(1deg)}.card:nth-child(3n){transform:rotate(-1.2deg)}
+.card h3{margin:0 0 8px;font:600 22px Fredoka,Rubik,sans-serif;color:#ffc2dc}
+.card p{margin:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:start}
+.big{font-size:clamp(22px,2.6vw,30px);line-height:1.35;font-weight:500;margin:0}
+.manual{list-style:none;padding:0;margin:0;display:grid;gap:2px}
+.manual li{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:16px;padding:16px 0;border-top:2px solid currentColor}
+.manual li b{font-weight:800}
+.line{position:relative;padding-left:44px}
+.line::before{content:"";position:absolute;left:14px;top:8px;bottom:8px;width:6px;border-radius:6px;background:linear-gradient(var(--red),var(--sky));box-shadow:0 0 14px var(--red)}
+.stop{position:relative;padding:0 0 34px}
+.stop::before{content:"";position:absolute;left:-38px;top:4px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:5px solid var(--red)}
+.stop.now::before{background:var(--red);box-shadow:0 0 0 8px #ff4f8b44,0 0 24px #ff4f8b}
+.stop small{font-family:Caveat,cursive;font-size:26px;color:#ff8fb8;display:block;line-height:1}
+.stop h3{margin:4px 0 4px;font-size:24px;font-weight:800}
+.stop p{margin:0;max-width:60ch}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chips span{border:2px solid currentColor;border-radius:99px;padding:8px 16px;font-weight:500}
+footer{padding:60px 0 40px}
+footer .big{font-weight:900;font-size:clamp(34px,5vw,60px);line-height:1.02;margin-bottom:24px}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--red);color:#fff;padding:12px 18px;border-radius:99px;opacity:0;transition:opacity .2s;pointer-events:none}
+@media(max-width:480px){nav .links a{padding:10px 9px;font-size:15px}nav b{font-size:18px;white-space:nowrap}}@media(max-width:820px){header,.two{grid-template-columns:minmax(0,1fr)}.manual li{grid-template-columns:minmax(0,1fr);gap:4px}}
+@media(prefers-reduced-motion:no-preference){.wig{animation:wig 3.5s ease-in-out infinite;transform-origin:center}@keyframes wig{50%{transform:rotate(-4deg)}}#path{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.6s .3s ease-out forwards}@keyframes draw{to{stroke-dashoffset:0}}}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><b style="font-family:Fredoka">Mikku <span style="color:var(--red)">♥</span></b>
+<div class="links"><a href="#about">About</a><a href="#manual">Manual</a><a href="#hello">Say hi</a></div></nav>
+
+<header>
+<div>
+<span class="tag hand" style="color:#ff8fb8">hello, fellow magical weirdo</span>
+<h1>Hi, I'm Mikku. The new, shinier, more-myself me.</h1>
+<p class="lede">Based in Tampere and open to what's next. I know who I am, and I'm done sanding off the quirks. This page is the unsanded version.</p>
+<div class="btns"><a class="btn" href="#hello">Say hi</a><a class="btn o" href="#manual">Read my manual</a></div>
+</div>
+<figure style="margin:0;position:relative"><img src="hero.jpg" alt="Mikku sitting on stone steps in a pink sparkly T-shirt and pink ruffled trousers" style="width:100%;height:auto;max-height:80vh;object-fit:cover;object-position:center 40%;border-radius:28px;border:3px solid #ff4f8b;box-shadow:0 0 40px #ff4f8b55;display:block" width="853" height="920"><figcaption class="hand" style="position:absolute;right:14px;bottom:10px;font-size:28px;color:#fff;text-shadow:0 2px 8px #000">that's me, in ruffles</figcaption></figure>
+</header>
+</div>
+
+<section id="about" class="band"><div class="w two">
+<div><h2>Who I am, honestly</h2><p class="hand" style="font-size:28px;margin:0">short version: curious, a bit sideways, kind.</p></div>
+<div>
+<p class="big">I notice the small strange stuff other people walk past. I ask the question everyone was quietly thinking. I know who I am. Now I'm choosing where to point it, and I'd rather be the real me a bit clumsily than a polished copy of someone else.</p>
+<div class="chips"><span>based in Tampere, Finland</span><span>speaks Finnish and English</span><span>powered by love, unicorns and fairy dust</span></div>
+</div>
+</div></section>
+
+<section id="good"><div class="w">
+<h2>Things I'm weirdly good at</h2>
+<div class="grid">
+<div class="card"><h3>Saying the awkward thing</h3><p>Kindly, and usually right on time. Meetings get shorter when somebody does.</p></div>
+<div class="card"><h3>Going deep on obsessions</h3><p>Currently: unicorns, edge cases and building a life on purpose. Ask me about any of them at your own risk.</p></div>
+<div class="card"><h3>Writing my own manuals</h3><p>I keep a library of how-tos for my own life, so future me isn't confused by past me.</p></div>
+<div class="card"><h3>Finding the edge cases</h3><p>Eyes for details. I'm the one who asks "but what if the user does this?" before it ships.</p></div>
+<div class="card"><h3>Making teams better</h3><p>I care about the quality of the work and of the team doing it, and I push both a little further.</p></div>
+<div class="card"><h3>Starting over without drama</h3><p>New chapter, new notebook. I'm good at beginnings, and I'm learning to be good at middles.</p></div>
+</div>
+</div></section>
+
+<section id="said" style="padding-top:0"><div class="w">
+<figure class="card" style="margin:0;transform:none;padding:clamp(22px,4vw,44px)">
+<span class="hand" style="font-size:28px;color:#ff8fb8">what a colleague said, unprompted</span>
+<blockquote style="margin:10px 0 18px;font-size:clamp(19px,2.2vw,24px);line-height:1.45;font-weight:500">“He has given a very strong focus towards the quality of his work and has been working to improve team work and project's quality as a whole. He always thinks outside of the box, has eyes for details and almost always manages to point out the edge cases when it comes to feature implementation. Mikko is also an awesome colleague, who's funny, easy to get along, understanding and encouraging. <mark style="background:var(--red);color:#fff;padding:0 4px">His quirkiness brings joy to people.</mark>”</blockquote>
+<figcaption>A former teammate, in a LinkedIn recommendation. <a href="https://www.linkedin.com/in/mikkoluokkanen/">Proof on LinkedIn</a>.</figcaption>
+</figure>
+</div></section>
+
+<section id="pics" style="padding-top:0"><div class="w">
+<h2>Proof of quirk</h2>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))">
+<figure class="card" style="padding:10px;margin:0"><img src="unicorn.jpg" alt="Mikku in an inflatable pink unicorn costume in a shop" loading="lazy" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;display:block"><figcaption class="hand" style="font-size:24px;padding:6px 6px 0">unicorn mode</figcaption></figure><figure class="card" style="padding:10px;margin:0"><img src="sparkle.jpg" alt="Mikku holding a glitter wand in front of a tinsel curtain" loading="lazy" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;display:block"><figcaption class="hand" style="font-size:24px;padding:6px 6px 0">sparkle levels: high</figcaption></figure><figure class="card" style="padding:10px;margin:0"><img src="winter.jpg" alt="Mikku in a winter coat and a pastel striped scarf" loading="lazy" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;display:block"><figcaption class="hand" style="font-size:24px;padding:6px 6px 0">winter, pastel edition</figcaption></figure><figure class="card" style="padding:10px;margin:0"><img src="summer.jpg" alt="Mikku in a cap and glasses outdoors" loading="lazy" style="width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;display:block"><figcaption class="hand" style="font-size:24px;padding:6px 6px 0">summer, mostly</figcaption></figure>
+</div></div></section>
+
+<section id="manual" class="red"><div class="w two">
+<div><h2>User manual: working with Mikku</h2><p class="hand" style="font-size:28px;margin:0">version 1.0, still in beta, forever in beta</p></div>
+<ul class="manual">
+<li><b>I do my best work when</b><span>the task is clear, the vibe is honest and I can go deep</span></li>
+<li><b>Talk to me</b><span>Straight. Say what you mean and I'll do the same. I don't play guessing games, and I'd rather hear the blunt version than decode a hint.</span></li><li><b>Getting in</b><span>I'm not the easiest person to approach. Get past that and you have a friend for life.</span></li>
+<li><b>Calling me</b><span>My phone lives on Do Not Disturb, permanently. Calling probably won't reach me, so send a message instead and I'll get back to you.</span></li>
+<li><b>If I go quiet</b><span>I'm probably thinking, not sulking. Nudge me, I won't mind.</span></li>
+<li><b>I light up about</b><span>unicorns, fairies, love, and the edge case nobody else spotted</span></li>
+<li><b>I'm working on</b><span>Finishing things, asking for help sooner, and being loud about what I like.</span></li>
+<li><b>Bugs (features?)</b><span>Occasional awkward silence. Over-enthusiastic tangents. Strong snack opinions.</span></li>
+</ul>
+</div></section>
+
+<section id="line"><div class="w two">
+<div><h2>The red line</h2><p class="big" style="font-size:20px">One thread through everything I do, starting now. The stops change; the line keeps going.</p></div>
+<div class="line">
+<div class="stop"><small>before</small><h3>Software teams, quality and edge cases</h3><p>Built software with great teams, sweated the details, and learned exactly what kind of work and people bring out my best.</p></div>
+<div class="stop now"><small>now, December 2026</small><h3>Fully me, on purpose</h3><p>Living my life in Tampere and drawing my red line deliberately: a life plan, a personal manual library, and this page.</p></div>
+<div class="stop"><small>next 3 months</small><h3>Point it somewhere good</h3><p>Try things in public, keep what fits, drop what doesn't, and say yes to people and work that feel like me.</p></div>
+<div class="stop"><small>someday</small><h3>A life that fits me, quirks included</h3><p>Known for being unmistakably myself, and good at being unmistakably myself.</p></div>
+</div>
+</div></section>
+
+<footer id="hello" class="band"><div class="w">
+<p class="big">Say hi. I promise to be only medium awkward about it.</p>
+<div class="btns"><a class="btn" href="https://www.instagram.com/hypermikku/">DM me on Instagram</a><a class="btn o" href="https://www.linkedin.com/in/mikkoluokkanen/">Find me on LinkedIn</a></div>
+<p class="note" style="margin-top:40px;max-width:60ch">Honest footnote: this site is vibe coded with Claude, and proudly so. It isn't here to prove I can build websites. It's here to show, completely transparently, who I am and what I'm about. The words, the photos and the ruffles are all mine.</p><p class="note">Made by Mikku, unsanded. © 2026 · Bug reports about the AI vibes: already known, won't fix, working as intended. 🦄</p>
+</div></footer>
+
+</body>
+</html>
